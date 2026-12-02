@@ -1,0 +1,3 @@
+test,statistic,p_value
+Kruskal-Wallis: PM2.5 differs across the 12 cities,162039.73850398246,0.0
+Mann-Whitney: weekend vs weekday PM2.5 (40k samples each),776770272.5,1.1386686881417634e-12

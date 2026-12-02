@@ -1,0 +1,11 @@
+model,RMSE,MAE,R2,note
+"M4 OLS, log1p target (FA)",730.645,29.265,-413.143,back-transformed
+M0 mean baseline,35.97,21.758,-0.004,train mean
+"M8 Gradient boosting, weather only (FW)",16.159,9.274,0.797,29 features
+M3 Lasso (FA),13.876,6.728,0.851,alpha=0.05
+"M1 OLS (FA, 37 feat.)",13.596,6.504,0.857,"unscaled, closed form"
+M2 Ridge (FA),13.514,6.475,0.858,"alpha=1e+03, TimeSeriesSplit CV"
+M7 KNN k=15 (FA),13.338,7.507,0.862,40000 train rows subsampled
+M5 Random forest (FA),9.33,4.917,0.932,60000 train rows subsampled
+M6 Gradient boosting (FA),8.796,4.653,0.94,"400 iters, early stop"
+"M9 Gradient boosting, FA + lags (FB)",6.467,3.205,0.968,40 features

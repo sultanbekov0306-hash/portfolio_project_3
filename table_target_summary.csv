@@ -1,0 +1,11 @@
+,pm2_5 (ug/m3)
+count,315360.0
+mean,26.74
+std,33.33
+min,0.5
+50%,15.6
+90%,60.5
+99%,171.8
+max,459.1
+skewness,3.65
+IQR outlier share (%),9.3
